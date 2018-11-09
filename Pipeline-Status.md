@@ -7,14 +7,13 @@
 * All CI work is in a good state.
 
 ## Gluster-block: RED
-* Needs a CI build. Currently manual process
+* Has a pre-commit build step now, but only works with Centos7/F27.
 * Depends on other projects in order to build
 * No tests to speak of (only 1 test file)
 * AI: Nigel will work with Amar to get this sorted.
 
 ## CSI-Driver: YELLOW
-* Working builds, but no push to container registry
-* AI: Nigel will get this working.
+* Build automation in progress. Currently fails on dockerhub.
 
 ## Operator: RED
 * No code at this point
@@ -22,5 +21,7 @@
 * Project needs to get w/ Nigel re what this will look like
 * AI: John will document a plan.
 
-## Gluster-prometheus: Unknown
-* Sahina to help create a plan
+## Gluster-prometheus: YELLOW
+* gluster-prometheus has RPMs now.
+* Builds into the container by default.
+* Test situation is unknown. Needs some automated testing.
