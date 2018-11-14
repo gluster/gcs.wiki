@@ -43,7 +43,7 @@
 1. Push the branch and tag to GitHub
    ```sh
    $ git push upstream
-   $ git push tag v0.3
+   $ git push upstream tag v0.3
    ```
 
 
