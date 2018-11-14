@@ -1,3 +1,4 @@
+# General
 * Repos that need to cut a release
   * Glusterfs (Do we build on top of Gluster-5 tag or HEAD of release-5 branch?)
   * Glusterd2 (Is there a tag or master?)
@@ -16,10 +17,39 @@
 * Send out announce
 * Blog post (copy of announcement)
 
-Locking down container images:
+# Steps for making release
+
+1. Ensure your version of GCS repo is up-to-date:
+   ```sh
+   $ git checkout master
+   $ git pull
+   ```
+1. Create a release branch for the version:
+   ```sh
+   $ git checkout -b release-0.3
+   ```
+1. Lock down container images (See below)
+1. Commit fixed container image versions
+   ```sh
+   $ git add <modified files>
+   $ git commit -sSm 'Lock container images for 0.3 release'
+   ```
+1. Tag the release and provide a list of the significant changes in the annotation
+   ```sh
+   $ git tag -s v0.3
+   ```
+1. Push the branch and tag to GitHub
+   ```sh
+   $ git push upstream
+   $ git push tag v0.3
+   ```
+
+
+
+# Locking down container images
 * Images to lock down (currently) are:
-  * gluster-csi-driver - deploy/templates/gcs-manifests/gcs-csi.yml.j2
-  * glusterd2-nightly - deploy/templates/gcs-manifests/gcs-gd2.yml.j2
+  * gluster-csi-driver - `deploy/templates/gcs-manifests/gcs-csi.yml.j2`
+  * glusterd2-nightly - `deploy/templates/gcs-manifests/gcs-gd2.yml.j2`
 * Other images that are already version locked (no action required):
   * Kubernetes csi containers
   * etcd operator
