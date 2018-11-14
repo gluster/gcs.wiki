@@ -38,6 +38,8 @@
    ```sh
    $ git tag -s v0.3
    ```
+1. Run tests using tagged version prior to pushing to GitHub
+   - Currently, this is just ensuring the Vagrant environment comes up w/ all components
 1. Push the branch and tag to GitHub
    ```sh
    $ git push upstream
