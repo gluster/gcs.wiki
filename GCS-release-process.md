@@ -32,7 +32,7 @@
 1. Commit fixed container image versions
    ```sh
    $ git add <modified files>
-   $ git commit -sSm 'Lock container images for 0.3 release'
+   $ git commit -sSm 'Lock container images for release'
    ```
 1. Tag the release and provide a list of the significant changes in the annotation
    ```sh
