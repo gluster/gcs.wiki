@@ -12,8 +12,9 @@
 * No tests to speak of (only 1 test file)
 * AI: Nigel will work with Amar to get this sorted.
 
-## CSI-Driver: YELLOW
-* Build automation in progress. Currently fails on dockerhub.
+## CSI-Driver: GREEN
+* Build automation complete!
+* All patches are tested before being merged as well.
 
 ## Operator: RED
 * No code at this point
