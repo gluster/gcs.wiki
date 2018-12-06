@@ -6,11 +6,11 @@
 ## Glusterd2: GREEN
 * All CI work is in a good state.
 
-## Gluster-block: RED
+## Gluster-block: YELLOW
 * Has a pre-commit build step now, but only works with Centos7/F27.
 * Depends on other projects in order to build
+* Has nightly RPM builds now
 * No tests to speak of (only 1 test file)
-* AI: Nigel will work with Amar to get this sorted.
 
 ## CSI-Driver: GREEN
 * Build automation complete!
